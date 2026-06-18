@@ -1,12 +1,8 @@
 # spec-driven-dev-core
 
-**Generic** project documentation conventions: organize `docs/` with **specs** so everyone knows **which doc to edit after a code change**.
+Defines how to organize project `docs/`: folder layout, what each spec should cover, and **which doc to update when code changes**.
 
-- Not tied to any repo, industry, or stack
-- Works for single-end, multi-end, single-package, and monorepo setups
-- For **Cursor Agent** execution and **developers** aligning on maintenance habits
-
-Core loop: **code changed → update the matching spec → add a `CHANGELOG` entry**.
+Keeps **business capabilities** and **app-wide mechanics** in separate docs; one capability, one primary spec; changes logged in `CHANGELOG`. Works with any stack—single repo, multi-package, or monorepo; use only the half of the layout you need.
 
 ---
 
@@ -25,18 +21,12 @@ Folder names (`pages/`, `modules/`, etc.) are **conventional placeholders**. Ren
 
 ---
 
-## What problems does it solve?
+## What it does
 
-Common pain points at any scale:
-
-- **Implementation-order numbering** (`01`, `02`…)—unclear which doc to read later
-- **One feature split across files** with no index
-- **Same capability** duplicated in plans, features, and CHANGELOG
-- **Business details** mixed with **app-wide mechanics** in one file
-
-With multiple apps or packages, specs for the **same capability** often fail to line up.
-
-This skill answers: **where to write, how much to write, when to edit instead of creating a new file**.
+- Defines `docs/` layout: business specs (`pages/` or `modules/`) + mechanism specs (`cross-cutting/` or `foundation/`)
+- Provides templates for what each doc type should cover
+- Specifies which doc to update after code changes and how to log it in `CHANGELOG`
+- For multi-package / multi-end setups: each subproject owns its specs; link across when needed
 
 ---
 
